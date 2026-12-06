@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="profileTitle profileDesc">
+  <title id="profileTitle">Profile placeholder illustration for Vinodhini V</title>
+  <desc id="profileDesc">Stylized developer avatar silhouette with purple gradient glow on a dark navy background</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171A31" />
+      <stop offset="100%" stop-color="#090B18" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#090B18" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="32" fill="url(#bgGrad)" />
+  <circle cx="200" cy="180" r="150" fill="url(#glowGrad)" />
+
+  <!-- Subtle grid dots -->
+  <g fill="#7C3AED" opacity="0.22">
+    <circle cx="56" cy="56" r="2.5" />
+    <circle cx="80" cy="56" r="2.5" />
+    <circle cx="104" cy="56" r="2.5" />
+    <circle cx="56" cy="80" r="2.5" />
+    <circle cx="80" cy="80" r="2.5" />
+    <circle cx="320" cy="320" r="2.5" />
+    <circle cx="344" cy="320" r="2.5" />
+    <circle cx="344" cy="344" r="2.5" />
+  </g>
+
+  <!-- Outer ring -->
+  <circle cx="200" cy="185" r="118" fill="none" stroke="url(#purpleGrad)" stroke-width="2" stroke-dasharray="10 8" opacity="0.6" />
+
+  <!-- Stylized avatar -->
+  <circle cx="200" cy="152" r="48" fill="url(#purpleGrad)" />
+  <path d="M114 294 C114 238, 152 214, 200 214 C248 214, 286 238, 286 294 Z" fill="url(#purpleGrad)" opacity="0.92" />
+
+  <!-- Monogram badge -->
+  <circle cx="200" cy="152" r="36" fill="#090B18" opacity="0.22" />
+  <text x="200" y="164" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#F8FAFC" letter-spacing="2">VV</text>
+
+  <!-- Code brackets accent -->
+  <text x="200" y="348" text-anchor="middle" font-family="monospace" font-size="14" fill="#CBD5E1" opacity="0.85">&lt;Replace with your photo /&gt;</text>
+</svg>

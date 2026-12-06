@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="monitorTitle monitorDesc">
+  <title id="monitorTitle">AI Smart Monitoring and Automated Error Detection System preview</title>
+  <desc id="monitorDesc">Illustration representing an AI system monitoring dashboard with live telemetry wave, Isolation Forest anomaly spike, and error alert badge</desc>
+  <defs>
+    <linearGradient id="bgMonitor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1D38" />
+      <stop offset="100%" stop-color="#0D1024" />
+    </linearGradient>
+    <linearGradient id="accentMonitor" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#bgMonitor)" />
+  <circle cx="130" cy="80" r="110" fill="#7C3AED" opacity="0.14" />
+  <circle cx="520" cy="285" r="120" fill="#A855F7" opacity="0.12" />
+
+  <!-- Dashboard shell -->
+  <rect x="64" y="44" width="512" height="272" rx="16" fill="#090B18" stroke="#2D3158" stroke-width="1.5" />
+
+  <!-- Top metric cards -->
+  <rect x="88" y="68" width="144" height="58" rx="10" fill="#171A31" stroke="#2D3158" />
+  <rect x="104" y="82" width="52" height="7" rx="3.5" fill="#94A3B8" />
+  <rect x="104" y="98" width="84" height="12" rx="6" fill="url(#accentMonitor)" />
+
+  <rect x="248" y="68" width="144" height="58" rx="10" fill="#171A31" stroke="#2D3158" />
+  <rect x="264" y="82" width="60" height="7" rx="3.5" fill="#94A3B8" />
+  <rect x="264" y="98" width="76" height="12" rx="6" fill="#34D399" opacity="0.85" />
+
+  <rect x="408" y="68" width="144" height="58" rx="10" fill="#171A31" stroke="#EF4444" stroke-opacity="0.55" />
+  <circle cx="426" cy="86" r="5" fill="#EF4444" />
+  <rect x="438" y="82" width="72" height="7" rx="3.5" fill="#FCA5A5" />
+  <rect x="420" y="98" width="96" height="12" rx="6" fill="#EF4444" fill-opacity="0.3" />
+
+  <!-- Telemetry chart with anomaly spike -->
+  <rect x="88" y="142" width="314" height="150" rx="12" fill="#171A31" stroke="#2D3158" />
+  <path d="M106 254 L144 242 L182 246 L220 228 L258 238 L292 172 L322 230 L358 224 L384 232 L384 274 L106 274 Z" fill="url(#waveFill)" />
+  <path d="M106 254 L144 242 L182 246 L220 228 L258 238 L292 172 L322 230 L358 224 L384 232" fill="none" stroke="url(#accentMonitor)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="292" cy="172" r="7" fill="#EF4444" stroke="#F8FAFC" stroke-width="2" />
+
+  <!-- Alerts panel -->
+  <rect x="418" y="142" width="134" height="150" rx="12" fill="#171A31" stroke="#2D3158" />
+  <rect x="434" y="160" width="78" height="8" rx="4" fill="#E2E8F0" />
+
+  <rect x="434" y="182" width="102" height="28" rx="7" fill="#090B18" stroke="#EF4444" stroke-opacity="0.5" />
+  <circle cx="446" cy="196" r="4" fill="#EF4444" />
+  <rect x="456" y="192" width="66" height="7" rx="3.5" fill="#CBD5E1" />
+
+  <rect x="434" y="218" width="102" height="28" rx="7" fill="#090B18" stroke="#F59E0B" stroke-opacity="0.5" />
+  <circle cx="446" cy="232" r="4" fill="#F59E0B" />
+  <rect x="456" y="228" width="60" height="7" rx="3.5" fill="#CBD5E1" />
+
+  <rect x="434" y="254" width="102" height="28" rx="7" fill="#090B18" stroke="#10B981" stroke-opacity="0.45" />
+  <circle cx="446" cy="268" r="4" fill="#10B981" />
+  <rect x="456" y="264" width="54" height="7" rx="3.5" fill="#94A3B8" />
+</svg>

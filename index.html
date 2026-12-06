@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal developer portfolio of Vinodhini V, Computer Science Engineering student and aspiring Full Stack Developer."
+  />
+  <title>Vinodhini V | Full Stack Developer Portfolio</title>
+
+  <!-- Google Fonts for clean, modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessible skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header & Flexbox Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand" aria-label="Vinodhini V Home">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span class="brand-text">Vinodhini<span class="accent-dot">.</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HOME / HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Software Engineering &amp; Full Stack Opportunities
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I'm <span class="gradient-text">Vinodhini V</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science Engineering Student | Aspiring Full Stack Developer
+          </p>
+
+          <p class="hero-description">
+            I'm a Computer Science Engineering student passionate about Full Stack Development and emerging technologies. I enjoy building practical applications and learning new technologies to solve real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <div class="social-links" aria-label="Social Media Links">
+            <a
+              href="https://github.com/vinodhiniy37-sketch"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Visit Vinodhini V on GitHub"
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/vinodhini-v-b72073362/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Visit Vinodhini V on LinkedIn"
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Image Placeholder (Replace src with your photo, e.g., images/profile.jpg) -->
+        <div class="hero-media">
+          <div class="profile-frame">
+            <img
+              src="images/profile-placeholder.svg"
+              alt="Profile placeholder illustration for Vinodhini V"
+              class="profile-image"
+              width="360"
+              height="360"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 id="about-heading" class="section-title">Turning Ideas into Practical Software</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card card reveal">
+            <p class="about-lead">
+              Hello! I am <strong>Vinodhini V</strong>, a dedicated Computer Science and Engineering undergraduate with a strong enthusiasm for designing and developing full-stack web applications.
+            </p>
+            <p class="about-text">
+              My curiosity about how technology shapes everyday life drives me to explore both frontend interfaces and backend architectures. Whether it is creating accessible bilingual platforms, building structured tracking systems, or designing tools that improve online safety, I focus on writing clean, maintainable code and delivering thoughtful user experiences.
+            </p>
+            <p class="about-text">
+              I thrive on solving algorithmic and real-world problems, collaborating with peers, and continuously expanding my technical toolkit across modern JavaScript frameworks, databases, and emerging technologies.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-title">Full Stack Development</h3>
+                <p class="highlight-desc">Building responsive frontends paired with structured APIs and reliable databases.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-title">Problem Solving</h3>
+                <p class="highlight-desc">Breaking down complex challenges into logical, efficient, and user-centered solutions.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-title">Continuous Learning</h3>
+                <p class="highlight-desc">Actively exploring new frameworks, best practices, and emerging tech stacks.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Toolkit</span>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, databases, and developer tools I work with to build web and software projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z" />
+                <path d="M8 8h8l-.5 4H9l.3 3 2.7.8 2.7-.8.2-1.5" />
+              </svg>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-category">Semantic Markup</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M8 9h8M8 13h5M8 17h8" />
+              </svg>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-category">Responsive Styling</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M10 10v5a2 2 0 01-2 2M14 14.5c0 1.2.9 2 2 2s2-.8 2-2c0-1.4-2-1.8-2-3 0-.8.8-1.5 1.8-1.5.9 0 1.6.5 1.9 1.2" />
+              </svg>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-category">Interactive Web</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="2" fill="currentColor" />
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" />
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)" />
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)" />
+              </svg>
+            </div>
+            <h3 class="skill-name">React.js</h3>
+            <p class="skill-category">Frontend Library</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 20 7 20 17 12 22 4 17 4 7 12 2" />
+                <path d="M9 15V9l6 6V9" />
+              </svg>
+            </div>
+            <h3 class="skill-name">Node.js</h3>
+            <p class="skill-category">Backend Runtime</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="3" />
+                <path d="M7 10l3 2-3 2M13 14h4" />
+              </svg>
+            </div>
+            <h3 class="skill-name">Express.js</h3>
+            <p class="skill-category">REST APIs &amp; Routing</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c-3 0-4 1.3-4 3v2h5v1H6c-2 0-3 1.5-3 4s1 4 3 4h2v-2.5c0-1.5 1.2-2.5 3-2.5h4c1.5 0 2.5-1 2.5-2.5V6c0-1.7-1.2-3-5.5-3z" />
+                <path d="M12 21c3 0 4-1.3 4-3v-2h-5v-1h7c2 0 3-1.5 3-4s-1-4-3-4h-2v2.5c0 1.5-1.2 2.5-3 2.5H9c-1.5 0-2.5 1-2.5 2.5V18c0 1.7 1.2 3 5.5 3z" />
+              </svg>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-category">Scripting &amp; Logic</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 20 6.5 20 17.5 12 22 4 17.5 4 6.5 12 2" />
+                <path d="M15 9.5a4 4 0 100 5" />
+              </svg>
+            </div>
+            <h3 class="skill-name">C Programming</h3>
+            <p class="skill-category">Core Foundations</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+              </svg>
+            </div>
+            <h3 class="skill-name">MySQL</h3>
+            <p class="skill-category">Relational Database</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C9 6 7 9.5 7 13a5 5 0 0010 0c0-3.5-2-7-5-11z" />
+                <line x1="12" y1="13" x2="12" y2="22" />
+              </svg>
+            </div>
+            <h3 class="skill-name">MongoDB</h3>
+            <p class="skill-category">NoSQL Database</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="18" cy="18" r="3" />
+                <circle cx="18" cy="6" r="3" />
+                <path d="M6 9v6c0 1.7 1.3 3 3 3h6M18 9v6" />
+              </svg>
+            </div>
+            <h3 class="skill-name">Git and GitHub</h3>
+            <p class="skill-category">Version Control</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Work</span>
+          <h2 id="projects-heading" class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Practical applications designed to solve everyday challenges and deliver intuitive user experiences.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: CivicAI -->
+          <article class="project-card card reveal">
+            <div class="project-media">
+              <img
+                src="images/civicai.svg"
+                alt="Custom dark purple illustration representing CivicAI, a bilingual Tamil and English government scheme and complaint assistance platform"
+                class="project-image"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">CivicAI – AI-Powered Government Scheme and Complaint Assistance Platform</h3>
+              <p class="project-description">
+                A bilingual Tamil and English platform that helps users explore government schemes and submit complaints.
+              </p>
+              <ul class="tag-list" aria-label="Capabilities and focus areas of CivicAI">
+                <li class="tag">Bilingual (EN / தமிழ்)</li>
+                <li class="tag">AI Assistance</li>
+                <li class="tag">Government Schemes</li>
+                <li class="tag">Complaint Portal</li>
+              </ul>
+              <div class="project-actions">
+                <!-- Placeholder repository link: replace href with specific repo URL when published -->
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm view-project-btn"
+                  data-project="civicai"
+                >
+                  <span>View Project</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: JobShield AI -->
+          <article class="project-card card reveal">
+            <div class="project-media">
+              <img
+                src="images/jobscam-guard.svg"
+                alt="Preview interface of JobShield AI showing job listing risk analysis and safety checklist"
+                class="project-image"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">JobShield AI</h3>
+              <p class="project-description">
+                An AI-powered career intelligence and recruitment fraud detection platform helping users verify job offers, analyze resumes, and improve job-search safety.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in JobShield AI">
+                <li class="tag">Flutter</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">MongoDB</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm view-project-btn"
+                  data-project="jobshield"
+                >
+                  <span>View Project</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: AI Smart Monitoring and Automated Error Detection System -->
+          <article class="project-card card reveal">
+            <div class="project-media">
+              <img
+                src="images/ai-smart-monitor.svg"
+                alt="Preview dashboard of AI Smart Monitoring and Automated Error Detection System showing live telemetry, anomaly spike, and error alerts"
+                class="project-image"
+                width="640"
+                height="360"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI Smart Monitoring and Automated Error Detection System</h3>
+              <p class="project-description">
+                An AI-powered monitoring system designed to continuously monitor application or system performance, identify unusual behaviour, detect potential errors automatically, and provide alerts to help improve system reliability.
+              </p>
+              <ul class="project-features" aria-label="Key features of AI Smart Monitoring and Automated Error Detection System">
+                <li>Real-time system monitoring</li>
+                <li>Automated error detection</li>
+                <li>AI-based anomaly identification</li>
+                <li>Error alerts and notifications</li>
+                <li>Monitoring dashboard with error reports</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used in AI Smart Monitoring and Automated Error Detection System">
+                <li class="tag">React.js</li>
+                <li class="tag">Python</li>
+                <li class="tag">Flask</li>
+                <li class="tag">Scikit-learn</li>
+                <li class="tag">MongoDB</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm view-project-btn"
+                  data-project="aimonitor"
+                >
+                  <span>View Project</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <span class="timeline-badge">Undergraduate Degree</span>
+                <span class="timeline-status">Pursuing</span>
+              </div>
+              <h3 class="timeline-degree">
+                Bachelor of Engineering – Computer Science and Engineering
+              </h3>
+              <p class="timeline-institution">
+                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>Sri Shakthi Institute of Engineering and Technology</span>
+              </p>
+              <p class="timeline-summary">
+                Building strong foundations in Data Structures, Algorithms, Database Management Systems, Operating Systems, and Full Stack Web Development.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Interested in collaborating or discussing opportunities? Feel free to reach out through any of the channels below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info card reveal">
+            <h3 class="contact-card-title">Direct Channels</h3>
+            <p class="contact-card-copy">
+              Connect with me on GitHub or LinkedIn, or replace the email placeholder below with your preferred email address.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Email (Placeholder)</span>
+                  <!-- Replace with your real email address -->
+                  <a href="mailto:vinodhini.example@email.com" class="contact-value">
+                    vinodhini.example@email.com
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    href="https://github.com/vinodhiniy37-sketch"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value"
+                  >
+                    github.com/vinodhiniy37-sketch
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/vinodhini-v-b72073362/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value"
+                  >
+                    linkedin.com/in/vinodhini-v-b72073362
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form Column (Frontend Validation Only) -->
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <h3 class="contact-card-title">Send a Message</h3>
+            <p class="form-note">
+              This form validates your input on the client side. Because this portfolio runs without a backend server, submitting prepares a draft for your email app instead of transmitting over a server.
+            </p>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="e.g., Ananya Sharma"
+                autocomplete="name"
+                required
+              />
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <p class="field-error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-textarea"
+                rows="4"
+                placeholder="Tell me about your project or opportunity..."
+                required
+              ></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Validate &amp; Prepare Message
+            </button>
+
+            <div class="form-status" id="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <p class="footer-name">Vinodhini V</p>
+        <p class="footer-copy">&copy; <span id="current-year">2026</span> Vinodhini V. All rights reserved.</p>
+      </div>
+
+      <div class="footer-links">
+        <a
+          href="https://github.com/vinodhiniy37-sketch"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/vinodhini-v-b72073362/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+        >
+          LinkedIn
+        </a>
+        <a href="#top" class="footer-link">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div
+    class="modal-overlay"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card card">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Close project details"
+      >
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <span class="section-tag" id="modal-tag">Project Overview</span>
+      <h3 class="modal-title" id="modal-title">Project Title</h3>
+      <p class="modal-description" id="modal-description"></p>
+      <ul class="project-features modal-features" id="modal-features" hidden></ul>
+      <ul class="tag-list" id="modal-tech"></ul>
+      <p class="modal-placeholder-note" id="modal-note"></p>
+
+      <div class="modal-actions">
+        <a
+          href="https://github.com/vinodhiniy37-sketch"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          id="modal-repo-link"
+        >
+          Open GitHub Profile (Placeholder)
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
